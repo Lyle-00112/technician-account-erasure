@@ -1,0 +1,19 @@
+# technician-account-erasure
+
+> A Python deletion desk that clears technician records, revokes sessions, and closes issued credentials.
+
+## What this repository proves
+
+User outcome: A resumable field-service deletion workflow with dispatch reassignment and credential closure.
+Use case: Technician account erasure
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url="https://api.infrai.cc/v1"`
+
+Infrai capabilities used: auth.session.list_for_user, auth.session.revoke, account.keys.revoke
+Runnable entry points: see README.md
+Verification sources: `test_field_erasure.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
